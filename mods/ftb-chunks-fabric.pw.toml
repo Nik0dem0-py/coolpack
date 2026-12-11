@@ -1,13 +1,13 @@
 name = "FTB Chunks (Fabric)"
-filename = "ftb-chunks-fabric-2001.3.8.jar"
+filename = "ftb-chunks-fabric-2001.3.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "07e7eb0dad6324f663e79b47fe5e97758a0c3207"
+hash = "37a1884029bc586fb5867f829d21a70a91ec1743"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8216873
+file-id = 10218558
 project-id = 472657

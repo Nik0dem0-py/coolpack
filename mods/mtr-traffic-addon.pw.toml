@@ -1,13 +1,13 @@
 name = "MTR Traffic Addon"
-filename = "mtr-traffic-addon-26.10.3.jar"
+filename = "mtr-traffic-addon-2.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kythvg5P/versions/eDiSY6Bl/mtr-traffic-addon-26.10.3.jar"
+url = "https://cdn.modrinth.com/data/kythvg5P/versions/Ig9ipDjK/mtr-traffic-addon-2.1.4.jar"
 hash-format = "sha512"
-hash = "6db1fdd81902830e54389ffbc9cb077f94a2f67a38c76acbbaf4b556ea7f865147877dc58a19d80a2e4a0e2d8488ac02b891f701865fc7054d49039797b24715"
+hash = "611717c6e304a047f110028a8cdafb8999ace04bd7cfa809406c60f8ab6b89af49fd9fa0b6a1820f9d021d4b78bb05e546c338227b0c0a44414fd3dc75d62930"
 
 [update]
 [update.modrinth]
 mod-id = "kythvg5P"
-version = "eDiSY6Bl"
+version = "Ig9ipDjK"

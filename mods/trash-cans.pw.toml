@@ -1,13 +1,13 @@
 name = "Trash Cans"
-filename = "trashcans-1.1.1a-fabric-mc1.20.4.jar"
+filename = "trashcans-1.1.2-fabric-mc1.20.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4QrnfueM/versions/JJTVcWnj/trashcans-1.1.1a-fabric-mc1.20.4.jar"
+url = "https://cdn.modrinth.com/data/4QrnfueM/versions/r34biWNY/trashcans-1.1.2-fabric-mc1.20.4.jar"
 hash-format = "sha512"
-hash = "e75f2bd8338f01b09907f53a706cdca404e6481b10d07b96525c0642317a946738ed3b031c55b563e410a4e0c4b306c3ef96d6c8d647ab9e8e6a092a29f2952f"
+hash = "542775988305a71e832ba21fbaa5fffa7dd9df5c719ae6e15cc2095f807b4b9c157d5cb6f12ffd3fa3f53b7298eb9d31401d03fbb75ed08c621e00b8ee03f975"
 
 [update]
 [update.modrinth]
 mod-id = "4QrnfueM"
-version = "JJTVcWnj"
+version = "r34biWNY"

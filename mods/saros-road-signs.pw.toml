@@ -1,13 +1,13 @@
 name = "Saro´s Road Signs"
-filename = "Saros-Road-Signs-Fabric-1.20.1-4.14.jar"
+filename = "Saros-Road-Signs-Fabric-1.20.1-4.16.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ba3uA4qP/versions/vbDS2xK8/Saros-Road-Signs-Fabric-1.20.1-4.14.jar"
+url = "https://cdn.modrinth.com/data/Ba3uA4qP/versions/kdgha3Lu/Saros-Road-Signs-Fabric-1.20.1-4.16.jar"
 hash-format = "sha512"
-hash = "10b09ee372322ba9b2dfc4aa388df28e3a56cc87e4a5f21a1d672c4aa24b9b3d7c44fecdd68b2e769c49c2c58f557fd675d1ab4702c8d92d9ac92a6c3964499b"
+hash = "9a844eeffcebb220eec1a1aa2d2f660e47306abf0ac7dafd2711cb054edd40006698198593ef1368004996c0828ecec53aceac055d255bc9ac95f97d26c6c414"
 
 [update]
 [update.modrinth]
 mod-id = "Ba3uA4qP"
-version = "vbDS2xK8"
+version = "kdgha3Lu"

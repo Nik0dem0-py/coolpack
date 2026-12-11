@@ -1,13 +1,13 @@
 name = "Applied Energistics 2"
-filename = "appliedenergistics2-fabric-15.4.11.jar"
+filename = "appliedenergistics2-fabric-15.4.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XxWD5pD3/versions/xIOhOI9C/appliedenergistics2-fabric-15.4.11.jar"
+url = "https://cdn.modrinth.com/data/XxWD5pD3/versions/hRMIJ07u/appliedenergistics2-fabric-15.4.12.jar"
 hash-format = "sha512"
-hash = "c3206fd416bb14db17af7198a711e51504a853cd6c55a7c4eca8e0700c755880fc9268c033a1b97e158be4bb2d2eed6d13b12f113456904fe4dfe03f00ac3dde"
+hash = "b37fe52ed322ef444637272bb272d012aa24d11a41cfcd7429f1d72b1c6592ecdf908b324a7bcb7175bc193a9dde305cfb189c300d7290bb239e3069c1f303b7"
 
 [update]
 [update.modrinth]
 mod-id = "XxWD5pD3"
-version = "xIOhOI9C"
+version = "hRMIJ07u"

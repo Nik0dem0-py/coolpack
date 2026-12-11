@@ -1,13 +1,13 @@
 name = "Cubes Without Borders"
-filename = "cwb-fabric-3.0.0+mc1.20.jar"
+filename = "cwb-5.0.0+1.20.0.fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/KpTt0KNS/cwb-fabric-3.0.0%2Bmc1.20.jar"
-hash-format = "sha1"
-hash = "e303bca92b0724f69ce3d8cdb500fb4040e7482f"
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/tjtmtBtH/cwb-5.0.0%2B1.20.0.fabric.jar"
+hash-format = "sha512"
+hash = "9538898ee85a38555dc3027684c109d2ce44e296fde4337ac18ad527e3295f0c786a89d0fdca71e50bc2980d8f9584693599b92a4482ab6afad2e12f4b2f7c66"
 
 [update]
 [update.modrinth]
 mod-id = "ETlrkaYF"
-version = "KpTt0KNS"
+version = "tjtmtBtH"

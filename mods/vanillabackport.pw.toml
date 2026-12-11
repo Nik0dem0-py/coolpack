@@ -1,13 +1,13 @@
 name = "Vanilla Backport"
-filename = "VanillaBackport-fabric-1.20.1-1.1.7.10.jar"
+filename = "VanillaBackport-fabric-1.20.1-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/KbcStX3T/VanillaBackport-fabric-1.20.1-1.1.7.10.jar"
+url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/SgvHEKg5/VanillaBackport-fabric-1.20.1-1.2.2.jar"
 hash-format = "sha512"
-hash = "c5a6cf68f5c185cbe72c3f5c7cbff996f90482c0573391c97f630a0707cb24eb9000c780d6bcf97adf92aaf4617be21e757b8db2614715450243f00aff4c6e03"
+hash = "ff90c8edb7ca94be2b7d0e82214cc1b3bafe6e4dbf70aff3d4f54964cd192db40643188c78735d4b3e54e28186f035064a8e5b9a8989420c8cbfe32c48a8c085"
 
 [update]
 [update.modrinth]
 mod-id = "6xwxDTgf"
-version = "KbcStX3T"
+version = "SgvHEKg5"

@@ -1,13 +1,13 @@
 name = "World PIDS-Pack [MTR 4/JCM]"
-filename = "World_PIDS-Pack-210.zip"
+filename = "World_PIDS-Pack-221.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/szeOgXns/versions/GqJ05PiA/World_PIDS-Pack-210.zip"
+url = "https://cdn.modrinth.com/data/szeOgXns/versions/ioCv5mVa/World_PIDS-Pack-221.zip"
 hash-format = "sha512"
-hash = "3369fdbe9e611e0282542da4ca33e8a2def616788c888bf21556c728c2636903eb72f5ef541fbde8121ae566733ebd5b44c4aa4dd15978dd5d36b1c80eaf9c74"
+hash = "dcacd06f811255c30cd772738a08b5210313b932e764adc0e71fcf8f70a7c97a7dc39f1ad963aba9ef4581c7ae742c4e934e8e7e1f94193a6d4a2cf395cf1003"
 
 [update]
 [update.modrinth]
 mod-id = "szeOgXns"
-version = "GqJ05PiA"
+version = "ioCv5mVa"
