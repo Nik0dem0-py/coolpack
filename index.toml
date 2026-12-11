@@ -76,11 +76,6 @@ hash = "8d4062c1773719f1e07818d27233ce07c9caf65dd52f9263c4699519dcf02ffa"
 metafile = true
 
 [[files]]
-file = "mods/backport-copper-age.pw.toml"
-hash = "510d99c50e0930c544123ba49843d38afe5f18aa8745e35a3d309f328aa4d218"
-metafile = true
-
-[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "3a98a859fa740b1d49301cfedd1a951a77cd75ea65062c99f3f3d0c365f837e6"
 metafile = true
